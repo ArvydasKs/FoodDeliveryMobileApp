@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">PrifsAndroid</string>
+    <string name="login_btn_lt">Jungtis</string>
+    <string name="login_btn_en">Log in</string>
+    <string name="register_btn_lt">Registruotis</string>
+    <string name="register_btn_en">Register</string>
+
+    <string name="login_fld_en">Username</string>
+    <string name="password_fld_en">Password</string>
+    <string name="name_fld_en">Name</string>
+    <string name="surname_fld_en">Surname</string>
+    <string name="phone_num_fld_en">Phone Number</string>
+    <string name="address_fld_en">Address</string>
+    <string name="licence_fld_en">Licence</string>
+    <string name="bdate_fld_en">Birthdate</string>
+    <string name="vehicle_type_fld_en">Vehicle Type</string>
+
+    <string name="driver_btn_en">I am a driver</string>
+    <string name="register_user_btn_en">Create</string>
+
+    <string name="history_btn_en">View history</string>
+    <string name="update_info_btn_en">Update info</string>
+    <string name="delete_account_btn_en">Delete my account</string>
+    <string name="view_reviews_btn_en">View reviews</string>
+    <string name="restaurant_list_label_en">Restaurant list</string>
+    <string name="ready_orders_label_en">Orders ready for pickup</string>
+    <string name="claim_order_btn_en">Claim order for delivery</string>
+
+
+    <string name="back_btn_en">Back</string>
+    <string name="logout_btn_en">Log out</string>
+
+    <string name="add_cart_btn_en">Add to cart</string>
+    <string name="create_order_btn_en">Create order</string>
+
+    <string name="order_history_label_en">My order history</string>
+
+    <string name="chat_label_en">Chat</string>
+    <string name="message_body_fld_en">Message text here…</string>
+    <string name="send_message_btn_en">Send message</string>
+    <string name="deliver_order_btn_en">Deliver order</string>
+    <string name="review_client_btn_en">Review client</string>
+    <string name="review_driver_btn_en">Review driver</string>
+    <string name="review_restaurant_btn_en">Review restaurant</string>
+
+
+    <string name="review_label_en">Review for </string>
+    <string name="review_body_fld_en">Leave a review…</string>
+    <string name="review_rating_en">Select a rating: </string>
+    <string name="send_review_btn_en">Send review</string>
+
+    <string name="my_reviews_label_en">Reviews about me</string>
+</resources>
